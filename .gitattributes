@@ -1,0 +1,3 @@
+# Keep the bytes recorded in S2/SHA256SUMS on every operating system.
+S2/** -text
+*.npz binary

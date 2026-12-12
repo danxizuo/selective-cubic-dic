@@ -1,0 +1,53 @@
+﻿case_id,reference,target,component,profile,u_nominal_px,v_nominal_px,case_note
+Sample3_000,Sample3/Sample3 Reference.tif,Sample3/Sample3-000 X0.00 Y0.00 N2 C0 R0.tif,"u,v",,0.0,0.0,rigid_translation
+Sample3_001,Sample3/Sample3 Reference.tif,Sample3/Sample3-001 X0.10 Y0.10 N2 C0 R0.tif,"u,v",,0.1,0.1,rigid_translation
+Sample3_002,Sample3/Sample3 Reference.tif,Sample3/Sample3-002 X0.20 Y0.20 N2 C0 R0.tif,"u,v",,0.2,0.2,rigid_translation
+Sample3_003,Sample3/Sample3 Reference.tif,Sample3/Sample3-003 X0.30 Y0.30 N2 C0 R0.tif,"u,v",,0.3,0.3,rigid_translation
+Sample3_004,Sample3/Sample3 Reference.tif,Sample3/Sample3-004 X0.40 Y0.40 N2 C0 R0.tif,"u,v",,0.4,0.4,rigid_translation
+Sample3_005,Sample3/Sample3 Reference.tif,Sample3/Sample3-005 X0.50 Y0.50 N2 C0 R0.tif,"u,v",,0.5,0.5,rigid_translation
+Sample3_006,Sample3/Sample3 Reference.tif,Sample3/Sample3-006 X0.60 Y0.60 N2 C0 R0.tif,"u,v",,0.6,0.6,rigid_translation
+Sample3_007,Sample3/Sample3 Reference.tif,Sample3/Sample3-007 X0.70 Y0.70 N2 C0 R0.tif,"u,v",,0.7,0.7,rigid_translation
+Sample3_008,Sample3/Sample3 Reference.tif,Sample3/Sample3-008 X0.80 Y0.80 N2 C0 R0.tif,"u,v",,0.8,0.8,rigid_translation
+Sample3_009,Sample3/Sample3 Reference.tif,Sample3/Sample3-009 X0.90 Y0.90 N2 C0 R0.tif,"u,v",,0.9,0.9,rigid_translation
+Sample3_010,Sample3/Sample3 Reference.tif,Sample3/Sample3-010 X1.00 Y1.00 N2 C0 R0.tif,"u,v",,1.0,1.0,rigid_translation
+Sample10_01,Sample10/aaa_b2_00.tif,Sample10/aaa_b2_01.tif,"u,v",,,,sinusoidal
+Sample10_02,Sample10/aaa_b2_00.tif,Sample10/aaa_b2_02.tif,"u,v",,,,sinusoidal
+Sample10_03,Sample10/aaa_b2_00.tif,Sample10/aaa_b2_03.tif,"u,v",,,,sinusoidal
+Sample10_04,Sample10/aaa_b2_00.tif,Sample10/aaa_b2_04.tif,"u,v",,,,sinusoidal
+Sample10_05,Sample10/aaa_b2_00.tif,Sample10/aaa_b2_05.tif,"u,v",,,,sinusoidal
+Sample10_06,Sample10/aaa_b2_00.tif,Sample10/aaa_b2_06.tif,"u,v",,,,sinusoidal
+Sample10_07,Sample10/aaa_b2_00.tif,Sample10/aaa_b2_07.tif,"u,v",,,,sinusoidal
+Sample10_08,Sample10/aaa_b2_00.tif,Sample10/aaa_b2_08.tif,"u,v",,,,sinusoidal
+Sample10_09,Sample10/aaa_b2_00.tif,Sample10/aaa_b2_09.tif,"u,v",,,,sinusoidal
+Sample12_01,Sample12/oht_cfrp_00.tiff,Sample12/oht_cfrp_01.tiff,"u,v",,,,open_hole_experiment
+Sample12_02,Sample12/oht_cfrp_00.tiff,Sample12/oht_cfrp_02.tiff,"u,v",,,,open_hole_experiment
+Sample12_03,Sample12/oht_cfrp_00.tiff,Sample12/oht_cfrp_03.tiff,"u,v",,,,open_hole_experiment
+Sample12_04,Sample12/oht_cfrp_00.tiff,Sample12/oht_cfrp_04.tiff,"u,v",,,,open_hole_experiment
+Sample12_05,Sample12/oht_cfrp_00.tiff,Sample12/oht_cfrp_05.tiff,"u,v",,,,open_hole_experiment
+Sample12_06,Sample12/oht_cfrp_00.tiff,Sample12/oht_cfrp_06.tiff,"u,v",,,,open_hole_experiment
+Sample12_07,Sample12/oht_cfrp_00.tiff,Sample12/oht_cfrp_07.tiff,"u,v",,,,open_hole_experiment
+Sample12_08,Sample12/oht_cfrp_00.tiff,Sample12/oht_cfrp_08.tiff,"u,v",,,,open_hole_experiment
+Sample12_09,Sample12/oht_cfrp_00.tiff,Sample12/oht_cfrp_09.tiff,"u,v",,,,open_hole_experiment
+Sample12_10,Sample12/oht_cfrp_00.tiff,Sample12/oht_cfrp_10.tiff,"u,v",,,,open_hole_experiment
+Sample12_11,Sample12/oht_cfrp_00.tiff,Sample12/oht_cfrp_11.tiff,"u,v",,,,open_hole_experiment
+Sample14_L1,Sample14/Sample14 Reference.tif,Sample14/Sample14 L1 Amp0.1.tif,"u,exx",profiles/Sample14_L1.csv,,,workbook_Lagrangian
+Sample14_L3,Sample14/Sample14 Reference.tif,Sample14/Sample14 L3 Amp0.1.tif,"u,exx",profiles/Sample14_L3.csv,,,workbook_Lagrangian
+Sample14_L5,Sample14/Sample14 Reference.tif,Sample14/Sample14 L5 Amp0.1.tif,"u,exx",profiles/Sample14_L5.csv,,,workbook_Lagrangian
+Sample15_K50,Sample15/Reference.tif,Sample15/P200_K50_N2.tif,"v,eyy",profiles/Sample15_K50.csv,,,extended_K250_method
+Sample15_K100,Sample15/Reference.tif,Sample15/P200_K100_N2.tif,"v,eyy",profiles/Sample15_K100.csv,,,extended_K250_method
+Sample15_K150,Sample15/Reference.tif,Sample15/P200_K150_N2.tif,"v,eyy",profiles/Sample15_K150.csv,,,extended_K250_method
+Sample15_K200,Sample15/Reference.tif,Sample15/P200_K200_N2.tif,"v,eyy",profiles/Sample15_K200.csv,,,extended_K250_method
+Sample15_K250,Sample15/Reference.tif,Sample15/P200_K250_N2.tif,"v,eyy",profiles/Sample15_K250.csv,,,challenge_K250_method
+Sample15_K300,Sample15/Reference.tif,Sample15/P200_K300_N2.tif,"v,eyy",profiles/Sample15_K300.csv,,,extended_K250_method
+Sample15_K350,Sample15/Reference.tif,Sample15/P200_K350_N2.tif,"v,eyy",profiles/Sample15_K350.csv,,,extended_K250_method
+Sample15_K400,Sample15/Reference.tif,Sample15/P200_K400_N2.tif,"v,eyy",profiles/Sample15_K400.csv,,,extended_K250_method
+Star1_deformed,Star1/DIC_Challenge_Wave_Reference_NoiseFree.tif,Star1/DIC_Challenge_Wave_Deformed_NoiseFree.tif,v,,,,amplitude_0.5_px
+Star2_deformed,Star2/DIC_Challenge_Wave_Reference_Noisy.tif,Star2/DIC_Challenge_Wave_Deformed_Noisy.tif,v,,,,amplitude_0.5_px
+Star2_noise,Star2/DIC_Challenge_Wave_Reference_Noisy.tif,Star2/DIC_Challenge_Wave_Noisy2.tif,"u,v",,0,0,zero_motion_noise_floor
+Star3_deformed,Star3/DIC_Challenge_Wave_Reference_Strain.tif,Star3/DIC_Challenge_Wave_Deformed_Strain.tif,eyy,,,,amplitude_0.05_strain
+Star4_deformed,Star4/DIC_Challenge_Wave_Reference_Strain_Noise.tif,Star4/DIC_Challenge_Wave_Deformed_Strain_Noise.tif,eyy,,,,amplitude_0.05_strain
+Star4_noise,Star4/DIC_Challenge_Wave_Reference_Strain_Noise.tif,Star4/DIC_Challenge_Wave_Strain_Noise2.tif,"u,v",,0,0,zero_motion_noise_floor
+Star5_deformed,Star5/DIC_Challenge_Star_Noise_Ref.tif,Star5/DIC_Challenge_Star_Noise_Def.tif,v,,,,amplitude_0.5_px
+Star5_noise,Star5/DIC_Challenge_Star_Noise_Ref.tif,Star5/DIC_Challenge_Star_Noise.tif,"u,v",,0,0,zero_motion_noise_floor
+Star6_deformed,Star6/DIC_Challenge_Star_Strain_Noise_Ref.tif,Star6/DIC_Challenge_Star_Strain_Noise_Def.tif,eyy,,,,amplitude_0.05_strain
+Star6_noise,Star6/DIC_Challenge_Star_Strain_Noise_Ref.tif,Star6/DIC_Challenge_Star_Strain_Noise.tif,"u,v",,0,0,zero_motion_noise_floor

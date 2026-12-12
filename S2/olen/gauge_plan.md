@@ -1,0 +1,7 @@
+# Additional finite-gauge diagnostic
+
+This is a supplementary diagnostic specified after seeing the main comparisons. Its purpose is to test the spatial consistency of a scalar slope estimate with a displacement change across a 20-pixel interval. It does not change the frozen method, its thresholds, or the primary evaluation.
+
+At each node with a complete three-node support in the axial direction and complete affine 3 by 3 stencils at all three of those nodes, average the three slope estimates with Simpson weights (1, 4, 1) / 6. Compare each with the 20-pixel secant of the analytic displacement in the primary 640 generated pairs. For the three AA5086 series, use every consecutive image pair and compare the same integral with the secants of the unchanged 31-pixel affine displacement and quadratic centre displacements estimated at 21 and 31 pixels. Require valid status and at least 0.90 zero-mean normalized correlation for all endpoints of both extra fits in the experimental series. The affine secant is a compatibility check. The two quadratic secants are comparison measurements with shared image data.
+
+Report all eligible observations and those for which at least one of the three strain samples received a cubic correction. Preserve empty sets. Pool squared differences separately within each dataset, reference and region. The supplementary analysis is descriptive. For all controlled fields give each image equal weight within the full-domain comparison. No selection or threshold calibration uses these secants.

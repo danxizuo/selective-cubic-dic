@@ -1,8 +1,0 @@
-{
-  "utc": "2026-12-12T04:02:37.047004+00:00",
-  "files": {
-    "multicore.cuh": "a2db77dd540bdd11a2b5c7de0b039c5cf3029bf15cf573aab521bb2e210828e0",
-    "engine.cu": "4f49485f35b17a9d316406dabe40fa4e57d477716b8c07c7f25bc80d18b2a2bd"
-  },
-  "reason": "Post-evaluation software checks. Reject sub-31-pixel input images for the 30-lag prefilter. Recalculate the nearly zero target variance on the CPU to identify flat patches. No changes to the estimator, CUDA kernels, thresholds, comparisons or data. Earlier sources are retained under olen/locked_src."
-}
